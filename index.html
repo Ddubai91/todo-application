@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>My daily task list</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add Task</h2>
+      <form>
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="Enter task">
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date">
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Filters</h2>
+      <div class="filters">
+        <button type="button">All</button>
+        <button type="button">Active</button>
+        <button type="button">Completed</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task List</h2>
+      <ul class="task-list">
+        <li>
+          <input type="checkbox">
+          <span class="title">Finish HTML practice</span>
+          <span class="priority high">High</span>
+          <span class="date">2026-12-26</span>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+
+        <li>
+          <input type="checkbox">
+          <span class="title">Make CSS folder</span>
+          <span class="priority medium">Medium</span>
+          <span class="date">2026-12-27</span>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Open folder in VS Code</span>
+          <span class="priority low">Low</span>
+          <span class="date">2026-12-25</span>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+
+        <li>
+          <input type="checkbox">
+          <span class="title">Check mobile view</span>
+          <span class="priority high">High</span>
+          <span class="date">2026-12-28</span>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+
+        <li class="completed">
+          <input type="checkbox" checked>
+          <span class="title">Update README file</span>
+          <span class="priority low">Low</span>
+          <span class="date">2026-12-25</span>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Daily Tasks</p>
+  </footer>
+</body>
+</html>
